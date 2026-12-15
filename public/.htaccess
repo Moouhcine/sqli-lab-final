@@ -1,0 +1,4 @@
+RewriteEngine On
+RewriteCond %{THE_REQUEST} \s/+file-gateway\.php[?\s] [NC]
+RewriteRule ^file-gateway\.php$ - [F]
+RewriteRule ^files/(.*)$ file-gateway.php?path=$1 [END,QSA]

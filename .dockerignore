@@ -1,0 +1,12 @@
+# Keep only project inputs needed for the Docker build.
+.git
+.env
+.env.*
+!.env.example
+**/.git
+**/.env
+**/.env.*
+**/*.log
+coverage/
+node_modules/
+vendor/

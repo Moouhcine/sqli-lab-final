@@ -1,0 +1,24 @@
+# Local secrets and environment
+.env
+.env.*
+!.env.example
+
+# Runtime data, logs and generated files
+*.log
+*.pid
+*.seed
+coverage/
+.phpunit.cache/
+
+# Dependencies and build output
+/vendor/
+/node_modules/
+/dist/
+/build/
+
+# Local tooling and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
